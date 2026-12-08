@@ -27,6 +27,7 @@ Publish the website in Localhost.
 ## PROGRAM :
 ---
 index.html:
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -65,6 +66,7 @@ index.html:
 <script src="script.js"></script>
 </body>
 </html>
+
 
 style.css:
 
