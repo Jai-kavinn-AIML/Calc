@@ -80,7 +80,8 @@ body{background:var(--bg);display:flex;align-items:center;justify-content:center
 .result{font-size:34px;font-weight:700;font-family:"Courier New",monospace;word-break:break-all}
 .result.error{color:#b3261e;font-size:22px}
 .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-button{font:inherit;font-size:20px;font-weight:600;border:0;border-radius:12px;padding:16px 0;background:var(--key);color:var(--keytext);cursor:pointer;transition:transform .08s,filter .15s}
+button{font:inherit;font-size:20px;font-weight:600;border:0;border-radius:12px;pa
+dding:16px 0;background:var(--key);color:var(--keytext);cursor:pointer;transition:transform .08s,filter .15s}
 button:hover{filter:brightness(1.15)}
 button:active{transform:scale(.95)}
 button:focus-visible{outline:3px solid #fff;outline-offset:2px}
