@@ -26,7 +26,9 @@ Publish the website in Localhost.
 
 ## PROGRAM :
 ---
-
+```
+index.html
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -65,9 +67,9 @@ Publish the website in Localhost.
 <script src="script.js"></script>
 </body>
 </html>
-
-
-
+```
+style.css
+```
 :root{--bg:#1d2b3a;--body:#12202d;--screen:#e9f1e4;--ink:#12202d;--key:#2b3f52;--keytext:#f2f5f7;--op:#f0a73a;--optext:#2a1a00;--clear:#d9534f;--eq:#3bb08f;--eqtext:#06241b}
 @media (prefers-color-scheme: light){:root{--bg:#dfe7ee}}
 :root[data-theme="dark"]{--bg:#1d2b3a}
@@ -90,9 +92,9 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .del{background:#6b7c8c;color:#fff}
 .eq{background:var(--eq);color:var(--eqtext);grid-row:span 2}
 .zero{grid-column:span 2}
-
-
-
+```
+script.js
+```
 let current = "0";      // number being typed
 let previous = null;    // stored first operand
 let operator = null;    // pending operator
