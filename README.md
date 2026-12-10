@@ -26,8 +26,9 @@ Publish the website in Localhost.
 
 ## PROGRAM :
 ---
-index.html
+
 ```
+index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
